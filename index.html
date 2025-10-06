@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema Operacional - Principais Problemas</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Principais Problemas de um Sistema Operacional</h1>
+    <div class="menu-toggle" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="hardware.html">Hardware</a></li>
+        <li><a href="software.html">Software</a></li>
+        <li><a href="usabilidade.html">Usabilidade</a></li>
+        <li><a href="seguranca.html">Segurança</a></li>
+        <li><a href="referencias.html">Referências</a></li>
+      </ul>
+    </nav>
+    <div class="tema-switch">
+      <label for="tema">Tema:</label>
+      <select id="tema" onchange="mudarTema(this.value)">
+        <option value="auto">Automático</option>
+        <option value="claro">Claro</option>
+        <option value="escuro">Escuro</option>
+      </select>
+    </div>
+  </header>
+
+  <main>
+    <div class="card">
+      <h2>Bem-vindo!</h2>
+      <p>Este site apresenta os <strong>4 principais problemas de um sistema operacional</strong>, suas causas e como resolvê-los:</p>
+      <ul>
+        <li><a href="hardware.html">Problemas de Hardware</a></li>
+        <li><a href="software.html">Problemas de Software</a></li>
+        <li><a href="usabilidade.html">Problemas de Usabilidade</a></li>
+        <li><a href="seguranca.html">Problemas de Segurança</a></li>
+      </ul>
+    </div>
+
+    <div class="card busca">
+      <h3>Pesquisar problema:</h3>
+      <input type="text" id="buscaInput" placeholder="Digite uma palavra...">
+      <button onclick="buscarProblema()">Buscar</button>
+      <div id="resultadoBusca"></div>
+    </div>
+  </main>
+
+  <footer>
+    <p>Turma 2° Técnico - Alunos: Bryan, Marcos, Kauan e João Gabriel</p>
+  </footer>
+</body>
+</html>
